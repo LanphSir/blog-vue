@@ -28,6 +28,24 @@
 
 - 归档页（按月时间轴，菜单可达）、404 页、RSS 订阅（`/feed.xml`，浏览器自动发现）；文章管理「查看」直达详情页；公告三入口（横幅详情链接/侧栏公告卡/后台查看+复制链接）；文章浏览 5 分钟节流去重 + 预计阅读时长
 
+## 界面快照
+
+### 前台
+
+| 首页 | 文章详情 |
+| --- | --- |
+| ![前台首页](docs/screenshots/home.png) | ![文章详情](docs/screenshots/post.png) |
+
+| 评论区（置顶徽标 / Markdown / 可折叠回复） | 发表评论验证码 |
+| --- | --- |
+| ![评论区](docs/screenshots/comments.png) | ![评论验证码](docs/screenshots/captcha.png) |
+
+### 后台
+
+| 仪表盘 | 评论管理 |
+| --- | --- |
+| ![后台仪表盘](docs/screenshots/admin-dashboard.png) | ![评论管理](docs/screenshots/admin-comments.png) |
+
 ## 技术栈
 
 | 端 | 技术 |

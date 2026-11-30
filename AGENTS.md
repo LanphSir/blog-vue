@@ -59,6 +59,8 @@ Personal blog: `backend/` (FastAPI + SQLite) and `frontend/` (Vue 3 + Vite + Ele
 
 When a feature/workstream is completed, update `CHANGELOG.md` (reverse-chronological, `[x.y.z]` sections) and the affected parts of `docs/api.md`, `docs/architecture.md`, `README.md` and this file — the user requires doc updates together with the code.
 
+README「界面快照」images live in `docs/screenshots/` (6 PNGs: home/post/comments/captcha/admin-dashboard/admin-comments). Regenerate with a Playwright script against the dev servers (8000+5173): create approved demo comments marked with a `截图_` nickname prefix, shoot, then SQL-delete those rows and restore `site_comment_audit` to its previous value — never ship the demo rows. Headless Chromium needs CJK fonts (`~/.local/share/fonts/noto-cjk`) or every Chinese glyph renders as tofu; the model that reads screenshots back must support image input, otherwise verify via DOM assertions instead.
+
 ## Style
 
 - Backend: Python 3.12 type hints; PEP 695 generics (`class ApiResponse[T]`) are expected — ruff enables UP046/UP047. Line length 100.
